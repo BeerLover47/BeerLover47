@@ -1,12 +1,12 @@
 # 👋 Владислав (`@BeerLover47`)
 
-Начинающий DevOps / системный инженер. Работаю с Linux, реляционными базами данных (PostgreSQL), мониторингом и автоматизацией рутины, сейчас перехожу к Python и бэкенду.
+Учусь и развиваюсь в сторону DevOps / системного администрирования. Сейчас работаю с Linux, PostgreSQL и базовым мониторингом, постепенно перехожу к Python и бэкенду.
 
 ---
 
 ## 🛠️ Стек
 
-### Системы, скрипты и код
+### Системы и код
 <p align="left">
   <a href="#"><img src="https://img.shields.io/badge/Linux-Ubuntu_24.04_LTS-1E232A?style=for-the-badge&logo=ubuntu&logoColor=E95420&labelColor=161B22" alt="Ubuntu"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Bash-5.2%2B-1E232A?style=for-the-badge&logo=gnu-bash&logoColor=4EAA25&labelColor=161B22" alt="Bash"/></a>
@@ -31,29 +31,27 @@
 
 ---
 
-## 📌 Проекты
+## 📌 Мои проекты
 
-### 🐘 [PostgreSQL Bootcamp & Notes](https://github.com/BeerLover47/postgresql-bootcamp)
-Решения практических задач и личные шпаргалки по PostgreSQL 16 (89 SQL-скриптов и 10 конспектов):
-* Все виды соединений (`INNER`, `LEFT`, `FULL`, `Self-Join`), CTE, рекурсивные запросы (`WITH RECURSIVE` на примере обхода графа).
-* Изменение данных (`INSERT`/`UPDATE`/`DELETE`), генерация рядов (`generate_series`), представления (`VIEW` и `MATERIALIZED VIEW`).
-* Индексы B-Tree (обычные, функциональные, составные, частичные), чтение планов выполнения (`EXPLAIN ANALYZE`).
-* Агрегация (`GROUP BY`, `HAVING`), целостность данных (`CHECK`, `SEQUENCE`), транзакции, уровни изоляции и разбор дедлоков.
+### 🐘 [PostgreSQL Bootcamp](https://github.com/BeerLover47/postgresql-bootcamp)
+Мои решения задач по PostgreSQL 16 и короткие шпаргалки для себя (89 скриптов и 10 конспектов). Внутри:
+* джойны, CTE и рекурсивный обход графов (`WITH RECURSIVE`);
+* изменение данных, `VIEW` и материализованные представления;
+* индексы B-Tree и разбор планов запросов через `EXPLAIN ANALYZE`;
+* агрегация (`GROUP BY`, `HAVING`), ограничения, транзакции, уровни изоляции и дедлоки.
 
-### 🛠️ [Bash DevOps Toolkit](https://github.com/BeerLover47/linux-system-monitor)
-Набор из 9 автономных утилит системного администрирования и мониторинга на чистом Bash:
-* **Работа с диском:** генератор тестовых файлов (`fallocate`), нагрузочный тест диска с контролем свободного места (порог 1 ГБ) и 3 режима очистки.
-* **Логи Nginx:** генератор логов в Combined Log Format, парсинг и фильтрация на AWK, сборка отчётов в GoAccess.
-* **Мониторинг:** связка Prometheus + Node Exporter + Grafana, стресс-тесты (`stress`, `iperf3`) и самописный экспортер метрик под Nginx.
+### 🛠️ [Linux System Monitor](https://github.com/BeerLover47/linux-system-monitor)
+Набор из 9 скриптов на Bash для мониторинга и работы с системой:
+* генерация тестовых файлов, нагрузочный тест диска и очистка файловой системы;
+* генерация и парсинг логов Nginx через AWK + отчёты в GoAccess;
+* связка Prometheus + Node Exporter + Grafana, стресс-тесты (`stress`, `iperf3`) и свой простой экспортер метрик под Nginx.
 
 ### 🔋 [WattPeek](https://github.com/BeerLover47/WattPeek)
-Небольшая кроссплатформенная утилита (Windows / Linux) на Rust для отслеживания заряда беспроводной периферии:
-* Читает уровень заряда устройств по USB-донглам (включая работу через `hidraw` и правила `udev` в Linux).
-* Умеет тихо жить в системном трее (`--tray`) и поднимать окно по повторному запуску.
+Небольшая утилита под Windows и Linux, которая показывает заряд беспроводных девайсов (наушники, мыши через USB-донглы). Живёт в системном трее и не мешается.
 
 ---
 
-## 🔭 Чем занимаюсь сейчас
+## 🔭 Планы
 
-* Прокачиваю **Python** и основы бэкенда (работа с БД, асинхронность, API).
-* Дальше по плану — **Docker** и **CI/CD** пайплайны под Junior DevOps / SRE задачи.
+* Сейчас плотно сажусь за **Python** и основы бэкенда.
+* Дальше — **Docker** и **CI/CD**, чтобы закрыть базу под Junior DevOps / SRE.
