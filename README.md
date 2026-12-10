@@ -5,14 +5,14 @@
 ## Стек
 
 <p align="left">
-  <a><img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=ubuntu&logoColor=E95420" alt="Linux"/></a>
-  <a><img src="https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnu-bash&logoColor=4EAA25" alt="Bash"/></a>
-  <a><img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/></a>
-  <a><img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git"/></a>
-  <a><img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/></a>
-  <a><img src="https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx"/></a>
-  <a><img src="https://img.shields.io/badge/Prometheus-161B22?style=flat-square&logo=prometheus&logoColor=E6522C" alt="Prometheus"/></a>
-  <a><img src="https://img.shields.io/badge/Grafana-161B22?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana"/></a>
+  <a href="#стек"><img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=ubuntu&logoColor=E95420" alt="Linux"/></a>
+  <a href="#стек"><img src="https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnu-bash&logoColor=4EAA25" alt="Bash"/></a>
+  <a href="#стек"><img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/></a>
+  <a href="#стек"><img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git"/></a>
+  <a href="#стек"><img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/></a>
+  <a href="#стек"><img src="https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx"/></a>
+  <a href="#стек"><img src="https://img.shields.io/badge/Prometheus-161B22?style=flat-square&logo=prometheus&logoColor=E6522C" alt="Prometheus"/></a>
+  <a href="#стек"><img src="https://img.shields.io/badge/Grafana-161B22?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana"/></a>
 </p>
 
 ## Проекты
